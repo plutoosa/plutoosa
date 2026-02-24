@@ -1,6 +1,6 @@
 HI, I am Nqobizitha Shabalala
 
-I’m a second-year BSc IT Security and Network Engineering student at Eduvos with a passion for network engineering and cybersecurity. I enjoy designing and building networks using Cisco Packet Tracer, exploring IoT devices, and understanding how technology works at a deeper level.
+I’m a third year BSc IT Security and Network Engineering student at Eduvos with a passion for network engineering and cybersecurity. I enjoy designing and building networks using Cisco Packet Tracer, exploring IoT devices, and understanding how technology works at a deeper level.
 
 I have a curious mindset. I often open up devices just to see how they function and learn from hands-on experimentation. My skills include network configuration, Linux basics, Python for network programming, and MySQL database management, with a growing interest in secure systems and enterprise networks.
 
