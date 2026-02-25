@@ -4,7 +4,7 @@ I’m a third year BSc IT Security and Network Engineering student at Eduvos wit
 
 I have a curious mindset. I often open up devices just to see how they function and learn from hands-on experimentation. My skills include network configuration, Linux basics, Python for network programming, and MySQL database management, with a growing interest in secure systems and enterprise networks.
 
-I’m always eager to learn, experiment, and contribute to projects that challenge me to think critically and creatively about technology.
+I’m always eager to learn, experiment, and contribute to projects that challenge me to think critically and creatively about technology and how it functions.
 
 
 ## 🌐 Socials:
